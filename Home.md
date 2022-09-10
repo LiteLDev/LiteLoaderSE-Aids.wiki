@@ -1,5 +1,5 @@
 # 安装本扩展
-- 在扩展商店中搜索扩展 `LiteLodaerSE-Aids`
+- 在扩展商店中搜索扩展 `LiteLoaderSE-Aids`
 - 在 vsc 中使用快捷键 `Ctrl+P` 然后输入 `ext install moxicat.LLScriptHelper`
 
 # 补全库辅助
