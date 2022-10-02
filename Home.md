@@ -35,7 +35,7 @@ Tips: TypeScript同上
 - 快速卸载当前插件
 - 快速重载当前插件
 
-# 自定义补全库
+# 自定义补全库(Deprecated)
 推荐前往此处
 [自带&官方库](https://github.com/LiteLScript-Dev/HelperLib/) 进行PR，而不是重复造轮子
 
