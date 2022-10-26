@@ -20,7 +20,7 @@ LiteLoaderSE-Aids可以帮助你快速拉取社区补全库并实现自动配置
 ## 使用补全库
 下面列出了针对特定语言的使用方案
 ### JavaScript && NodeJs
-- 在对应语言页面 输入 `llse` 或 `lxl` 并回车，即可导入引用
+- 在对应语言页面 输入 `lls` 或 `lxl` 并回车，即可导入引用
 - 在vscode中创建文件时带上后缀 `llse.js` 或 `ll.js` 或 `lxl.js` 即可自动引入
 
 Tips: TypeScript同上
