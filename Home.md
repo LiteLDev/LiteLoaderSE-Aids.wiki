@@ -28,7 +28,7 @@ LiteLoaderSE-Aids可以帮助你快速拉取社区补全库并实现自动配置
 - 在对应语言页面 输入 `llse`或 `ll`或 `lls` 或 `lxl` 其中之一并回车，即可导入引用
 - 在vscode中创建文件时的后缀前带上 `llse.` 或 `ll.` 或 `lxl.` 即可自动引入
 
-## 注意事项
+## 注意事项
 
 - `TypeScript`需要手动转换为`JavaScript`才可被ll加载
 - `Python` 需要使用`pip`或在`配置页面`正确安装补全库
